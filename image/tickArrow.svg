@@ -1,0 +1,14 @@
+<svg
+  class="arrow-icon"
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 24 24"
+  width="24"
+  height="24"
+  fill="currentColor"
+  aria-hidden="true"
+>
+  <g transform="rotate(45 12 12)">
+    <rect x="10.5" y="9" width="3" height="11"/>
+    <polygon points="12,3 18,10 6,10"/>
+  </g>
+</svg>
